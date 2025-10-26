@@ -1,0 +1,7 @@
+1              !valeur de D
+1              !valeur du temps final t_max
+1              !valeur de la condition cfl 
+100             !valeur de la température initiale T_init
+3              !nombre de maillages
+3              !affichage pour quel maillage?
+

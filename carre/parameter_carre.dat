@@ -1,0 +1,3 @@
+300        !Température au bord droit
+100        !Temperature au bord gauche
+0          !Flux au bord nord et sud
